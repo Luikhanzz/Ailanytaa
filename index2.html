@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invitación Alany</title>
+
+  <style>
+    body{
+      margin:0;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+      background:#f5f5f5;
+      font-family:Arial, sans-serif;
+    }
+
+    .contenedor{
+      position: relative;
+      width: 350px;
+      max-width: 90%;
+    }
+
+    .imagen-principal{
+      width:100%;
+      border-radius:20px;
+    }
+
+    /* CLICK INVITACIÓN */
+    .boton-invitacion{
+      position:absolute;
+      top:57%;
+      left:50%;
+      transform:translate(-50%, -50%);
+      width:140px;
+      height:55px;
+      cursor:pointer;
+    }
+
+    /* WHATSAPP */
+    .boton-whatsapp{
+      position:absolute;
+      bottom:9%;
+      left:33%;
+      width:55px;
+      height:55px;
+      cursor:pointer;
+    }
+
+    /* UBICACIÓN */
+    .boton-mapa{
+      position:absolute;
+      bottom: 120px;%;
+      right:33%;
+      width:55px;
+      height:55px;
+      cursor:pointer;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="contenedor">
+
+    <!-- Imagen principal -->
+    <img src="invi2.jpg" alt="Invitación" class="imagen-principal">
+
+
+    <!-- WhatsApp -->
+    <a href="https://w.app/5c6hig" target="_blank" class="boton-whatsapp"></a>
+
+    <!-- Ubicación -->
+    <a href="https://maps.app.goo.gl/tECa5hqZmyqburbAA?g_st=ic" target="_blank" class="boton-mapa"></a>
+
+  </div>
+
+</body>
+</html>
